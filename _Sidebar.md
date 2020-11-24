@@ -1,19 +1,21 @@
-#### Project   
-  - [Home](Home)   
-  - [The Assignment](The-Assignment)     
-  - [Concept](Concept)     
-  - [Feedback](Feedback-Project)   
+### Tech Track
+  - [Home](Home)
+  - [The Assignment](The-Assignment)
+  - [Concept](Concept)
+  - [Feedback](Feedback-Project)
 
-#### Documentation
-   - **Functional Programming**   
-   [Survey Exersice](Survey-Exercise)   
-   [Functional Patterns](Functional-Patterns.md)
-   
-   - **Frontend Data**   
-   [Dataviz Course 2018](Dataviz-Course-2018)   
-   [D3js](D3js)   
+#### Functional Programming
+   - [Survey Exersice](Survey-Exercise)
+   - [Functional Patterns](Functional-Patterns)    
+  
+#### Frontend Data
+  - [Dataviz Course 2018](Dataviz-Course-2018)   
+  - [D3js](D3js)   
+  
+#### Frontend Applications
+  - [Frameworks](Frameworks.md)
 
-#### Other  
-  - [Logbook](Logbook)   
+### Notes
+  - [Journal](Journal)   
   - [Feedback](Feedback)
 

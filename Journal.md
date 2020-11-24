@@ -1,0 +1,69 @@
+# Tech Track Logbook
+
+## 19 Oktober
+
+- Created
+  - Repo
+    - readme
+    - Wiki
+
+- Cloned Repo & Wiki to local machine
+
+## 20 Oktober
+
+- Edit 
+  - readme
+  - Wiki
+
+Github bijgewerkt
+Briefing in wiki gezet
+
+import json data from html
+
+Whats Next?
+Checkenn welke data opschonen
+Data inladen
+
+## 21 Oktober
+
+Setup `live-server` for `fetch()` to work.
+survey.json file logged to the console using the the `fetch()` API. 
+
+## 22 Oktober
+
+String of numbers transformed to number type.
+
+` "0" ` 
+
+
+## 23 Oktober
+
+Transformed date strings to `Date` objects. Javascript can now do calculations with the transformed dates.  
+Corrected unusable values of IntrovertOfExtrovert to `Ambivert`
+
+# 2nd Week
+
+## 26 Oktober
+
+Research about the subject and setting up a research question.
+Analise the data profided by opendata.rdw.nl
+
+## 27 Oktober
+
+Tried to use & configure build toold like webpack & babel.js, ended up with the zero config build tool parcel, that works with the import of `.html` files.
+
+
+## 28 Oktober
+
+- Analysed different datasets from the _Open data parkeren_ API, and used `.fetch()` to import the data.
+- `console.log(ged)` different endpoint from opendata.rdw.nl.
+
+## 29 Oktober
+
+On this day, the files that I have stored on iCloud & oneDrive decided to duplicate themselves. I tried to fix the duplicstes. But ended up with both folders empty and unable to download to my local device. I tried a recovery tool that made it worse... After the whole day trying to fix this i finally recovered all my files. 
+
+
+
+# Frontend Data Logbook
+
+# 3rd Week
