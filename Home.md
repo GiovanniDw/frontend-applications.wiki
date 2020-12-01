@@ -1,33 +1,54 @@
-# Welcome to my Frontend Data wiki!
+<div align="center">
 
-> [Frontend Applications](https://cmda-tt.github.io/course-20-21/courses/frontend-applications/) is part of the [Tech Track](https://github.com/cmda-tt) given at [CMDA](https://github.com/cmda), and takes place during Project Information Design.
-> [ - _Learn more about .this(course) && the_ **Tech Track**](https://github.com/cmda-tt/course-20-21)  
-> 
-> My process for this course is documentated here in this Wiki!
+<h1>Welcome to my Tech-Track Wiki!</h1>
+
+This wiki documents my process during the Tech-Track<br>
+
+The Track is an elective track of the following 3 courses
+
+  <p>
+    <a href="https://cmda-tt.github.io/course-20-21/courses/functional-programming">
+      Functional Programming
+    </a>
+    <span> | </span>
+    <a href="https://cmda-tt.github.io/course-20-21/courses/frontend-data">
+      Frontend Data
+    </a>
+    <span> | </span>
+    <a href="https://cmda-tt.github.io/course-20-21/courses/frontend-applications">
+      Frontend Applications
+    </a>
+    </br>
+    <sup>given during Project Information Design <a href="https://github.com/cmda">@CMDA⤴︎</a></sup>
+  </p>
+  
+  
+  <sub>More information about the Tech Track?</sub>
+  </br>
+<sup>
+<a href="https://github.com/cmda-tt/course-20-21">@CMDA-TT⤴︎</a>
+</sup>
+</div>
 
 ## The Contents of this Wiki
 
-### Project
-  - [Home](Home)
-  - [The Assignment](The-Assignment)
-  - [Concept](Concept)
-  - [Feedback](Feedback-Project)
-
-#### Tech-Track
-
-##### Functional Programming
-   - [Survey Exersice](Survey-Exercise)
-   - [Functional Patterns](Functional-Patterns)    
-   - [Feedback](Feedback-FP.md)
-  
-##### Frontend Data
-  - [Dataviz Course 2018](Dataviz-Course-2018)   
-  - [D3js](D3js)   
-  - [Feedback](Feedback-FD.md)
-  
-##### Frontend Applications
-  - [Frameworks](Frameworks.md)
-
-### Notes
-  - [Journal](Journal)
-
+-   Tech-Track
+    -   [Home](Home)
+    -   [Assignments](Assignments)
+-   Project
+    -   [The Assignment](The-Assignment)
+    -   [Concept](Concept)
+    -   [Feedback](Feedback-Project)
+-   Functional Programming
+    -   [Survey Exersice](Survey-Exercise)
+    -   [Functional Patterns](Functional-Patterns)
+    -   [Feedback](Feedback-FP.md)
+-   Frontend Data
+    -   [Dataviz Course 2018](Dataviz-Course-2018)
+    -   [D3js](D3js)
+    -   [Feedback](Feedback-FD.md)
+-   Frontend Applications
+    -   [Frameworks](Frameworks.md)
+-   Notes
+    -   [Journal](Journal)
+    -   [Checklist](Checklist)
