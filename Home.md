@@ -18,10 +18,10 @@ The Track is an elective track of the following 3 courses
     <a href="https://cmda-tt.github.io/course-20-21/courses/frontend-applications">
       Frontend Applications
     </a>
-    </br>
-    <sup>given during Project Information Design <a href="https://github.com/cmda">@CMDA⤴︎</a></sup>
+    <br>
+   
   </p>
-  
+   <sup>given during Project Information Design <a href="https://github.com/cmda">@CMDA⤴︎</a></sup>
   
   <sub>More information about the Tech Track?</sub>
   </br>
