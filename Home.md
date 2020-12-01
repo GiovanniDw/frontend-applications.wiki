@@ -2,11 +2,11 @@
 
 <h1>Welcome to my Tech-Track Wiki!</h1>
 
-This wiki documents my process during the Tech-Track<br>
-
-The Track is an elective track of the following 3 courses
+<sup>This wiki documents my process during the Tech-Track</sup>
 
   <p>
+The Track is an elective track of the following 3 courses
+<br>
     <a href="https://cmda-tt.github.io/course-20-21/courses/functional-programming">
       Functional Programming
     </a>
@@ -19,12 +19,12 @@ The Track is an elective track of the following 3 courses
       Frontend Applications
     </a>
     <br>
-   
+    <sup>given during Project Information Design <a href="https://github.com/cmda">@CMDA⤴︎</a></sup>
   </p>
-   <sup>given during Project Information Design <a href="https://github.com/cmda">@CMDA⤴︎</a></sup>
   
-  <sub>More information about the Tech Track?</sub>
-  </br>
+  
+  <sup>More information about the Tech Track?</sup>
+  <br>
 <sup>
 <a href="https://github.com/cmda-tt/course-20-21">@CMDA-TT⤴︎</a>
 </sup>
