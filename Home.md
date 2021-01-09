@@ -53,3 +53,7 @@ The Track is an elective track of the following 3 courses
 -   Notes
     -   [Journal](Journal)
     -   [Checklist](Checklist)
+
+---
+
+![image](assets/visual.png)
