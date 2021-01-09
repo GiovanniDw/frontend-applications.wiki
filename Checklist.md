@@ -10,9 +10,9 @@
 
 ## Readme
 
--   [ ] Description
+-   [x] Description
 -   [ ] Concept
-    -   [ ] Research Question
+    -   [x] Research Question
 -   [ ] Data
     -   [ ] Data usage
     -   [ ] Data description
@@ -39,9 +39,9 @@
 
 ## Code
 
--   [ ] Important code at top
--   [ ] Split into functions
--   [ ] Functional programming applied
+-   [x] Important code at top
+-   [x] Split into functions
+-   [x] Functional programming applied
 -   [ ] Map/Foreach used right way?
 -   [ ] Quality
     -   [ ] Functional
