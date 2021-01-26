@@ -13,13 +13,13 @@
 
 -   [Survey Exersice](Survey-Exercise)
 -   [Functional Patterns](Functional-Patterns)
--   [Feedback](Feedback-FP.md)
+-   [Feedback](Feedback-FP)
 
 ### Frontend Data
 
 -   [Dataviz Course 2018](Dataviz-Course-2018)
 -   [D3js](D3js)
--   [Feedback](Feedback-FD.md)
+-   [Feedback](Feedback-FD)
 
 ### Frontend Applications
 
@@ -30,3 +30,5 @@
 
 -   [Journal](Journal)
 -   [Checklist](Checklist)
+
+---
