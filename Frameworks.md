@@ -13,39 +13,27 @@
 ## Topics
 
 -   Features
-
     -   Does the frameworks have unique features?
-
 -   Docs
-
     -   Rate the docs of the frameworks
-
 -   Structure
-
     -   How is the filestructure of the frameworks?
-
 -   Flexibility
-
     -   How flexible is the templating of the framework?
-
 -   Ecosystem
-
     -   How is the ecosystem of these frameworks. What kind of community is there, are they active?
-
 -   Performance
-
     -   What is the bundlesize? Whats supported? How do they optimize performance?
-
 -   Integration
     -   How are other libraries integrated like `D3` ?
 
 ## Features
 
-| React             | Vue                  | Svelte                                 |
-| ----------------- | -------------------- | -------------------------------------- |
+| React | Vue | Svelte |
+| --- | --- | --- |
 | lifecycle methods | Vue-cli is heel nice | lifecycle methods -> readable, imports |
-| A2                | B2                   | C2                                     |
-| A3                | B3                   | C3                                     |
+| A2 | B2 | C2 |
+| A3 | B3 | C3 |
 
 ## Docs
 

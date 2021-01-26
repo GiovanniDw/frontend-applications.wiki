@@ -3,19 +3,19 @@
 Visualise intresting insights about how The Netherlands deals with cars in different regions. Research data about parkinglots and parkingspaces, look for changes about this subject and compare differences for time, location and/or prices.  
 Find these insignts by exploring the datasets provided by [opendata.rdw.nl](https://opendata.rdw.nl).
 
-- [De auto in de stad](#de-auto-in-de-stad)
-  - [Creating a Concept](#creating-a-concept)
-    - [Mindmaps](#mindmaps)
-    - [Research](#research)
-      - [Subjects mentioned in the kick-off by `De Volkskrant`.](#subjects-mentioned-in-the-kick-off-by-de-volkskrant)
-      - [Intresting Subjects](#intresting-subjects)
-      - [Possibible Research Questions](#possibible-research-questions)
-  - [Concept: P&R](#concept-pr)
-    - [Relevant API's & Datasets](#relevant-apis--datasets)
-      - [Geo PenR](#geo-penr)
-    - [Datasets Open Parkeerdata](#datasets-open-parkeerdata)
-      - [The data I need](#the-data-i-need)
-  - [Concept: Parkeermogelijkheden](#concept-parkeermogelijkheden)
+-   [De auto in de stad](#de-auto-in-de-stad)
+    -   [Creating a Concept](#creating-a-concept)
+        -   [Mindmaps](#mindmaps)
+        -   [Research](#research)
+            -   [Subjects mentioned in the kick-off by `De Volkskrant`.](#subjects-mentioned-in-the-kick-off-by-de-volkskrant)
+            -   [Intresting Subjects](#intresting-subjects)
+            -   [Possibible Research Questions](#possibible-research-questions)
+-   [Concept: P&R](#concept-pr)
+    -   [Relevant API's & Datasets](#relevant-apis--datasets)
+        -   [Geo PenR](#geo-penr)
+    -   [Datasets Open Parkeerdata](#datasets-open-parkeerdata)
+        -   [The data I need](#the-data-i-need)
+-   [Concept: Parkeermogelijkheden](#concept-parkeermogelijkheden)
 
 ## Creating a Concept
 
@@ -66,7 +66,7 @@ Find these insignts by exploring the datasets provided by [opendata.rdw.nl](http
     -   Wat is het verschil in capaciteit bij deze mogelijkheden?
     -   Wat is het verschil per provincie.
 
-## Concept: P&R
+# Concept: P&R
 
 > Park & Ride
 
@@ -76,9 +76,9 @@ Find these insignts by exploring the datasets provided by [opendata.rdw.nl](http
     -   Hoeveel capaciteit heeft een P&R parkeerplaats?
     -   Is de capaciteit van P&R parkeerplaatsen toegenomen?
 
-### Relevant API's & Datasets
+## Relevant API's & Datasets
 
-#### Geo PenR
+### Geo PenR
 
 GEO Data laag met Park en Ride locaties.
 
@@ -113,9 +113,9 @@ https://opendata.rdw.nl/resource/6wzd-evwu.json
 ]
 ```
 
-### Datasets Open Parkeerdata
+## Datasets Open Parkeerdata
 
-#### The data I need
+### The data I need
 
 Endpoint: Speciale Dag
 
@@ -131,7 +131,7 @@ https://opendata.rdw.nl/resource/hpi4-mynq.json
 
 Endpoint: Parking Open
 
-## Concept: Parkeermogelijkheden
+# Concept: Parkeermogelijkheden
 
 > Parkeermogelijkheden
 

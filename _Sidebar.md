@@ -11,8 +11,8 @@
 
 ### Functional Programming
 
--   [Survey Exersice](Data-Cleaning-Exercise)
 -   [Functional Patterns](Functional-Patterns)
+-   [Survey Exersice](Data-Cleaning-Exercise)
 -   [Feedback](Feedback-FP)
 
 ### Frontend Data
