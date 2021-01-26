@@ -11,7 +11,7 @@
 
 ### Functional Programming
 
--   [Survey Exersice](Survey-Exercise)
+-   [Survey Exersice](Data-Cleaning-Exercise)
 -   [Functional Patterns](Functional-Patterns)
 -   [Feedback](Feedback-FP)
 

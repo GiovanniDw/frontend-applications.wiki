@@ -15,7 +15,7 @@ Find these insignts by exploring the datasets provided by [opendata.rdw.nl](http
       - [Geo PenR](#geo-penr)
     - [Datasets Open Parkeerdata](#datasets-open-parkeerdata)
       - [The data I need](#the-data-i-need)
-
+  - [Concept: Parkeermogelijkheden](#concept-parkeermogelijkheden)
 
 ## Creating a Concept
 
@@ -35,42 +35,46 @@ Find these insignts by exploring the datasets provided by [opendata.rdw.nl](http
 
 #### Subjects mentioned in the kick-off by `De Volkskrant`.
 
-- `opendata.rdw.nl` parkeerplaatsen & Parkeergarages
-- Cijfers over prijzen
-- Verschil in prijzen
-- Verschillen tussen locaties
-- Verschillen in prijzen
-- Verschillen in tijd nu en paar jaar geleden. 
+-   `opendata.rdw.nl` parkeerplaatsen & Parkeergarages
+-   Cijfers over prijzen
+-   Verschil in prijzen
+-   Verschillen tussen locaties
+-   Verschillen in prijzen
+-   Verschillen in tijd nu en paar jaar geleden.
 
 #### Intresting Subjects
 
-- `Parkeeren` `Garages` `Betaal Methodes` `Tab & Go` `Moderner geworden?` `Verschil in regio's` `Parkeerkosten` `Capaciteit voor gehandicapten?` `P+R`
+-   `Parkeeren` `Garages` `Betaal Methodes` `Tab & Go` `Moderner geworden?` `Verschil in regio's` `Parkeerkosten` `Capaciteit voor gehandicapten?` `P+R`
 
-- `Milieu(zone?)` `Uitstoot` `Verschil in uitstoot door Corona` `Minder uitstoot door millieu zones?` `Verschil parkeerkosten?` `Opgelopen kosten door milleuzone.`
+-   `Milieu(zone?)` `Uitstoot` `Verschil in uitstoot door Corona` `Minder uitstoot door millieu zones?` `Verschil parkeerkosten?` `Opgelopen kosten door milleuzone.`
 
 #### Possibible Research Questions
 
-- Wat zijn de modernste parkeergebieden in nederland?
-  - In welk gebied/stad zijn de meeste oplaadpalen voor electrische auto's?
-  - Bij welke parkeerplaatsen kan je alleen met je pinpas naar binnen?
-- Welke parkeerplaatsen zijn het beste toegankelijk voor mensen met een beperking?
-- Wat zijn de beste momenten om in een stad te parkeren?
-  - Welke parkeerplaatsen zijn 365 dagen per jaar open?
-  - Welke dagen is het goedkoopst/duurte om in de stad te parkeren?
-  - Wat zijn de parkeerkosten op een feestdag?
-- Heeft het aantal parkeerplaatsen invloed op de prijs?
-- Welke betaalmogelijkheden zijn er?
-- Op welke speciale dag kun je het beste in een stad parkeren?
-- Op welke momentent is parkeren in een gebied het goedkoopst?
+-   Wat zijn de modernste parkeergebieden in nederland?
+    -   In welk gebied/stad zijn de meeste oplaadpalen voor electrische auto's?
+    -   Bij welke parkeerplaatsen kan je alleen met je pinpas naar binnen?
+-   Welke parkeerplaatsen zijn het beste toegankelijk voor mensen met een beperking?
+-   Wat zijn de beste momenten om in een stad te parkeren?
+    -   Welke parkeerplaatsen zijn 365 dagen per jaar open?
+    -   Welke dagen is het goedkoopst/duurte om in de stad te parkeren?
+    -   Wat zijn de parkeerkosten op een feestdag?
+-   Heeft het aantal parkeerplaatsen invloed op de prijs?
+-   Welke betaalmogelijkheden zijn er?
+-   Op welke speciale dag kun je het beste in een stad parkeren?
+-   Op welke momentent is parkeren in een gebied het goedkoopst?
+-   Wat voor soorten parkeermogelijkheden zijn er?
+    -   Wat is het verschil in capaciteit bij deze mogelijkheden?
+    -   Wat is het verschil per provincie.
 
 ## Concept: P&R
+
 > Park & Ride
 
-- Wat zijn de mogelijkheden voor P&R in verschillende steden?
-  - Hoeveel P&R parkeerplaatsen zijn er in een regio?  
-  - Zijn de P&R Parkeerplaatsen toegenomen?  
-  - Hoeveel capaciteit heeft een P&R parkeerplaats?  
-  - Is de capaciteit van P&R parkeerplaatsen toegenomen?  
+-   Wat zijn de mogelijkheden voor P&R in verschillende steden?
+    -   Hoeveel P&R parkeerplaatsen zijn er in een regio?
+    -   Zijn de P&R Parkeerplaatsen toegenomen?
+    -   Hoeveel capaciteit heeft een P&R parkeerplaats?
+    -   Is de capaciteit van P&R parkeerplaatsen toegenomen?
 
 ### Relevant API's & Datasets
 
@@ -82,13 +86,13 @@ GEO Data laag met Park en Ride locaties.
 https://opendata.rdw.nl/resource/6wzd-evwu.json
 ```
 
- `areamanagerid` `number` AreaManagerId  
+`areamanagerid` `number` AreaManagerId  
  `areaid` `text` AreaId  
  `location` `location` Location  
  `areadesc` `text` AreaDesc  
  `startdataarea` `number` StartDataArea  
  `enddataarea` `number` EndDataArea  
- `usageid` `text` UsageId  
+ `usageid` `text` UsageId
 
 ```javascript
 [
@@ -111,11 +115,10 @@ https://opendata.rdw.nl/resource/6wzd-evwu.json
 
 ### Datasets Open Parkeerdata
 
-
-
 #### The data I need
 
 Endpoint: Speciale Dag
+
 ```html
 https://opendata.rdw.nl/resource/hpi4-mynq.json
 ```
@@ -126,6 +129,12 @@ https://opendata.rdw.nl/resource/hpi4-mynq.json
 
 `NameSpecialDay`
 
-
 Endpoint: Parking Open
 
+## Concept: Parkeermogelijkheden
+
+> Parkeermogelijkheden
+
+-   Wat voor soorten parkeermogelijkheden zijn er?
+    -   Wat is het verschil in capaciteit bij deze mogelijkheden?
+    -   Wat is het verschil per provincie.

@@ -40,7 +40,7 @@ The Track is an elective track of the following 3 courses
     -   [Concept](Concept)
     -   [Feedback](Feedback-Project)
 -   Functional Programming
-    -   [Survey Exersice](Survey-Exercise)
+    -   [Data Cleaning Exercise](Data-Cleaning-Exercise)
     -   [Functional Patterns](Functional-Patterns)
     -   [Feedback](Feedback-FP)
 -   Frontend Data
