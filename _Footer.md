@@ -5,7 +5,7 @@
     </a>
     <span> | </span>
     <a href="https://github.com/GiovanniDw/frontend-data/wiki">
-   <b>Frontend Data</b>
+   Frontend Data
     </a>
     <span> | </span>
     <a href="https://github.com/GiovanniDw/frontend-applications/wiki">
