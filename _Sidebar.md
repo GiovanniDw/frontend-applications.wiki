@@ -31,4 +31,4 @@
 -   [Journal](Journal)
 -   [Checklist](Checklist)
 
-<br><br>
+<br>
