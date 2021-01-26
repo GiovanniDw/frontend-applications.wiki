@@ -20,6 +20,8 @@ dsv(';', url, autoType, cleanParkingData).then(setData);
 
 `autoType` is a function from d3 that transforms the type of values from the objects and makes them usable.
 
+## Manipulating the Data
+
 `cleanParkingData` is a function I wrote to transform and edit some values for rendering to the DOM
 
 ```js
@@ -31,37 +33,40 @@ const cleanParkingData = (d) => {
 	d.latitude = +d.latitude;
 	d.longitude = +d.longitude;
 	d.capacity = +d.capacity;
-	// console.log(d);
-
 	return d;
 };
+```
 
----
+This functions replaces a value from `d.province` if there is one
 
+```js
 const cleanProvince = (d) => {
 	if (!d.province) return;
 	d.province = d.province.replace('Fryslân', 'Friesland');
 	return d;
 };
+```
 
----
+This Functions replaces the `d.usage` values with values I want to render to the dom
 
+```js
 const cleanUsage = (d) => {
 	try {
 		d.usage = d.usage
 			.replace('park and ride', 'P+R Parkeerplaats')
 			.replace('garage', 'Parkeergarage')
 			.replace('terrain', 'Parkeerterrein');
-
 		return d;
 	} catch (error) {
-		console.log(error);
+		console.error(error);
 	}
 
 	return d;
 };
 ```
 
-```javascript
-import { select } from 'd3';
-```
+### Formating the data
+
+After manipulating and cleaning the data. I wanted to format the data by transforming some values, and remove some values that I didn't need.
+
+`js formatData(data) `
