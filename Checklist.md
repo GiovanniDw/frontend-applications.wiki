@@ -17,19 +17,19 @@
     -   [ ] Data usage
     -   [ ] Data description
 -   [ ] Sketch of datavis
--   [ ] Features
+-   [x] Features
 -   [ ] Acknowlegdements
 
 ## Wiki
 
--   [ ] Debrief of assignment
+-   [x] Debrief of assignment
 -   [ ] Data
-    -   [ ] Data Cleaning
-    -   [ ] Data Transforming
+    -   [x] Data Cleaning
+    -   [x] Data Transforming
     -   [ ] Whats done with Invalid /empty values
--   [ ] Functional patterns
-    -   [ ] Description
-    -   [ ] Used in code
+-   [x] Functional patterns
+    -   [x] Description
+    -   [x] Used in code
 -   [ ] Process Documented
 -   [ ] Framework
     -   [ ] Description
@@ -43,11 +43,11 @@
 -   [x] Split into functions
 -   [x] Functional programming applied
 -   [ ] Map/Foreach used right way?
--   [ ] Quality
-    -   [ ] Functional
+-   [x] Quality
+    -   [x] Functional
     -   [ ] Consistent
-    -   [ ] Reusable
-    -   [ ] Naming conventions
+    -   [x] Reusable
+    -   [x] Naming conventions
 
 ## Concept
 
