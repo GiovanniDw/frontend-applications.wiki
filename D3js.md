@@ -165,7 +165,7 @@ export const nestedData = (data) => {
 
 `Input:`
 
-```json
+```js
 {
 	"id": 1,
 	"name": "P+R Station Appingedam (Appingedam)",
