@@ -168,7 +168,7 @@ export const nestedData = (data) => {
 `Input:`
 
 ```js
-[{
+{
 	"id": 1,
 	"name": "P+R Station Appingedam (Appingedam)",
 	"province": "Groningen",
@@ -180,7 +180,7 @@ export const nestedData = (data) => {
 	"minHeign": 0
 },{
 	...
-}]
+}
 
 ```
 
