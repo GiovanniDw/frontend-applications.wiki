@@ -133,7 +133,7 @@ The map function I wrote produces a new array with only the values I need.
 `Output:`
 
 ```json
-{
+[{
 	"id": 1,
 	"name": "P+R Station Appingedam (Appingedam)",
 	"province": "Groningen",
@@ -143,7 +143,7 @@ The map function I wrote produces a new array with only the values I need.
 	"longitude": 6.8620881539554,
 	"capacity": 22,
 	"minHeign": 0
-},{...}
+},{...}]
 ```
 
 ## Transfomring Data.
@@ -166,7 +166,7 @@ export const nestedData = (data) => {
 `Input:`
 
 ```js
-{
+[{
 	"id": 1,
 	"name": "P+R Station Appingedam (Appingedam)",
 	"province": "Groningen",
@@ -178,7 +178,7 @@ export const nestedData = (data) => {
 	"minHeign": 0
 },{
 	...
-}
+}]
 
 ```
 
