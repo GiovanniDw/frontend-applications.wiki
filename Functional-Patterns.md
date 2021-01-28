@@ -18,6 +18,8 @@ In the course functional programming we'll learn to create visualisations from d
 
 Functional Programming are collections of patterns and principles written wifth Javascript
 
+> ### Intresting Functional Pattern
+
 ## Impure VS Pure Functions
 
 ### Impure Function

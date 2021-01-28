@@ -118,18 +118,18 @@ Endpoint: Speciale Dag
 https://opendata.rdw.nl/resource/hpi4-mynq.json
 ```
 
-`AreaManagerId`
-
-`DateSpecialDay`
-
-`NameSpecialDay`
-
-Endpoint: Parking Open
+`AreaManagerId` `DateSpecialDay` `NameSpecialDay`
 
 # Concept: Parkeermogelijkheden
 
 > Parkeermogelijkheden
 
--   Wat voor soorten parkeermogelijkheden zijn er?
-    -   Wat is het verschil in capaciteit bij deze mogelijkheden?
-    -   Wat is het verschil per provincie.
+-   **Wat voor parkeermogelijkheden zijn er in Nederland?**
+
+    -   Welke parkeermogelijkheid zorgt voor de meeste parkeerplaatsen?
+
+        Wat is het verschil per provincie?
+
+    -   Is er een verband tussen de verschillende soorten parkeermogelijkheden en het gebied?
+
+        Is er een verschil te zien binnen en buiten de randstad?

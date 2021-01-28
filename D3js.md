@@ -1,4 +1,4 @@
-<h1>D3js</h1>
+<h1>How I've Used D3</h1>
 
 > [D3.js](https://d3js.org) is a JavaScript library for manipulating documents based on data. D3 helps you bring data to life using HTML, SVG, and CSS. D3’s emphasis on web standards gives you the full capabilities of modern browsers without tying yourself to a proprietary framework, combining powerful visualization components and a data-driven approach to DOM manipulation.
 
@@ -10,6 +10,11 @@
 	- [Transfomring Data.](#transfomring-data)
 - [Manipulating The DOM](#manipulating-the-dom)
 	- [d3-selection](#d3-selection)
+		- [`d3.select()`](#d3select)
+		- [`d3.selectAll()`](#d3selectall)
+		- [`d3.exit()` & `d3.remove()`](#d3exit--d3remove)
+		- [`selection.enter()` & `selection.append()`](#selectionenter--selectionappend)
+		- [`selection.merge();`](#selectionmerge)
 
 # Grabbing the Data
 
@@ -200,6 +205,55 @@ export const nestedData = (data) => {
 
 ## d3-selection
 
-d3-selection has alternative methods to `document.querySelector()` called `d3.select()`
+d3-selection has alternative methods to `document.querySelector()` and is called `d3.select()`
 
 This method creates a d3 selection object with helper methods that can be used to manipulate the dom.
+
+### `d3.select()`
+
+`select('g.pie')` selects the first `g` element that has the classname `.pie`.
+
+```js
+const selection = select('g.pie');
+```
+
+### `d3.selectAll()`
+
+`selectAll('g.arc')` selects all `g.arc` elements that will be rendered to the dom and `.data(pieData)` binds data to these elements.
+
+```js
+const selectionWithData = selection.selectAll('g.arc').data(pieData);
+```
+
+### `d3.exit()` & `d3.remove()`
+
+These d3 methods will remove elements from the DOM if the associated data to that element is changed or removed.
+
+```js
+selectionWithData.exit().remove();
+```
+
+### `selection.enter()` & `selection.append()`
+
+`selection.enter()` gets enter selection of data with missing elements.
+`selection.append('g')` creates dom elements for each data point without a DOM element
+
+```js
+const selectionWidthUpdate = selectionWithData
+	.enter()
+	.append('g')
+	.attr('class', 'arc');
+```
+
+### `selection.merge();`
+
+returns a new selection merging this `selectionWidthUpdate` with the specified other selection.
+
+In this case  
+`selectionWidthUpdate()` is merged with `selectionWithData.select('path.arc')`
+
+```js
+const path = selectionWidthUpdate
+	.append('path')
+	.merge(selectionWithData.select('path.arc'));
+```
