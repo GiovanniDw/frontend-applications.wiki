@@ -2,6 +2,17 @@
 
 > [D3.js](https://d3js.org) is a JavaScript library for manipulating documents based on data. D3 helps you bring data to life using HTML, SVG, and CSS. D3’s emphasis on web standards gives you the full capabilities of modern browsers without tying yourself to a proprietary framework, combining powerful visualization components and a data-driven approach to DOM manipulation.
 
+- [D3js](#d3js)
+- [Grabbing the Data](#grabbing-the-data)
+- [Manipulating the Data](#manipulating-the-data)
+	- [Formating & Reducing](#formating--reducing)
+		- [`Input`](#input)
+			- [`Output`](#output)
+	- [Transfomring Data.](#transfomring-data)
+		- [**`Input:`**](#input-1)
+			- [**`Output:`**](#output-1)
+- [Manipulating The DOM](#manipulating-the-dom)
+
 # Grabbing the Data
 
 The first thing that needs to be done when visualizing data is getting the data.
@@ -49,7 +60,7 @@ const cleanProvince = (d) => {
 
 This Functions replaces the `d.usage` values with values I want to render to the dom
 
-```js
+```typescript
 const cleanUsage = (d) => {
 	try {
 		d.usage = d.usage
@@ -89,7 +100,7 @@ export const formatData = (data) => {
 
 The map function I wrote produces a new array with only the values I need.
 
-Input
+### `Input`
 
 ```json
 {
@@ -114,10 +125,13 @@ Input
 	"openingTimes": "1",
 	"tariffs": "1",
 	"Operator": "Appingedam"
+},{
+...
 }
+
 ```
 
-Output
+#### `Output`
 
 ```json
 {
@@ -129,14 +143,17 @@ Output
 	"latitude": 53.325488634795,
 	"longitude": 6.8620881539554,
 	"capacity": 22,
-	"minHeign": 0,
-	"active": false
+	"minHeign": 0
+},{
+	...
 }
 ```
 
 ## Transfomring Data.
 
 To create a pie chart I had to manipulate and nest values. To do this I used the `rollups` function from `d3`. This function returns a nested array.
+
+`nestedData()`
 
 ```js
 export const nestedData = (data) => {
@@ -148,3 +165,34 @@ export const nestedData = (data) => {
 	return nested;
 };
 ```
+
+### **`Input:`**
+
+```json
+{
+	"id": 1,
+	"name": "P+R Station Appingedam (Appingedam)",
+	"province": "Groningen",
+	"usage": "P+R Parkeerplaats",
+	"city": "Appingedam",
+	"latitude": 53.325488634795,
+	"longitude": 6.8620881539554,
+	"capacity": 22,
+	"minHeign": 0
+},{
+	...
+}
+
+```
+
+#### **`Output:`**
+
+```js
+[
+	['P+R Parkeerplaats', 329],
+	['Parkeergarage', 540],
+	['Parkeerterrein', 114],
+];
+```
+
+# Manipulating The DOM
