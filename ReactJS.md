@@ -1,46 +1,15 @@
-# Create React App
+> <h1> React </h1>
+> A JavaScript library for building user interfaces
 
-# Getting the data
+**Table of Content**
 
-## Geo Projection
+- [Components](#components)
+	- [SVG Component with `createContext()`](#svg-component-with-createcontext)
+	- [The `useEffect()` hook](#the-useeffect-hook)
+	- [DrawMap Component](#drawmap-component)
+- [`useState()`](#usestate)
 
-```js
-import { geoMercator, geoPath } from 'd3';
-
-const projection = geoMercator().scale(6000).center([5.55, 52.2]);
-const path = geoPath(projection);
-```
-
-## PenR Data
-
-### Transforming data
-
-```js
-import React, {
-	useEffect,
-	useRef,
-	useState,
-	createContext,
-	useContext,
-} from 'react';
-
-const Context = createContext(null);
-
-export const SVGContainer = ({ children, width, height }) => {
-	const svgRef = useRef(null);
-	const [svg, setSvg] = useState(null);
-	useEffect(() => setSvg(svgRef.current), []);
-	return (
-		<svg ref={svgRef} width={width} height={height}>
-			<Context.Provider value={svg}>{children}</Context.Provider>
-		</svg>
-	);
-};
-
-export function useSvg() {
-	return useContext(Context);
-}
-```
+## Components
 
 ```js
 const App = () => {
@@ -63,6 +32,10 @@ const App = () => {
 };
 ```
 
+### SVG Component with `createContext()`
+
+The `createContext()` api creates a reference element, this reference element is exported and van be used in other components.
+
 ```js
 import React, {
 	useEffect,
@@ -89,6 +62,10 @@ export function useSvg() {
 	return useContext(Context);
 }
 ```
+
+### The `useEffect()` hook
+
+can be used to change values, the `return` of the `useEffect` is created to update dom element values without side Effects
 
 ```js
 import { select, zoom, geoBounds } from 'd3';
@@ -122,6 +99,10 @@ export const ZoomContainer = (props) => {
 	return <g transform={`translate(${x}, ${y}) scale(${k})`}>{children}</g>;
 };
 ```
+
+### DrawMap Component
+
+Renders topojson features to display a map to the DOM. And adds points to that map.
 
 ```js
 export const DrawMap = (props) => {
@@ -192,6 +173,16 @@ const Circle = styled.circle`
 	}
 `;
 ```
+
+## `useState()`
+
+```js
+const [data, setData] = useState();
+```
+
+The useState Function from react makes it easyer to manage states.
+
+the `data` variable from `useState();` will be updated with data when the `setData(data)` function is called. en wil set the current data to the `data` variable
 
 ```js
 const csvPenR =
