@@ -1,21 +1,16 @@
-# De auto in de stad
+<h1>De auto in de stad</h1>
 
 Visualise intresting insights about how The Netherlands deals with cars in different regions. Research data about parkinglots and parkingspaces, look for changes about this subject and compare differences for time, location and/or prices.  
 Find these insignts by exploring the datasets provided by [opendata.rdw.nl](https://opendata.rdw.nl).
 
--   [De auto in de stad](#de-auto-in-de-stad)
-    -   [Creating a Concept](#creating-a-concept)
-        -   [Mindmaps](#mindmaps)
-        -   [Research](#research)
-            -   [Subjects mentioned in the kick-off by `De Volkskrant`.](#subjects-mentioned-in-the-kick-off-by-de-volkskrant)
-            -   [Intresting Subjects](#intresting-subjects)
-            -   [Possibible Research Questions](#possibible-research-questions)
--   [Concept: P&R](#concept-pr)
-    -   [Relevant API's & Datasets](#relevant-apis--datasets)
-        -   [Geo PenR](#geo-penr)
-    -   [Datasets Open Parkeerdata](#datasets-open-parkeerdata)
-        -   [The data I need](#the-data-i-need)
--   [Concept: Parkeermogelijkheden](#concept-parkeermogelijkheden)
+**Table of Contents**
+
+- [Concept: P&R](#concept-pr)
+  - [Relevant API's & Datasets](#relevant-apis--datasets)
+    - [Geo PenR](#geo-penr)
+  - [Datasets Open Parkeerdata](#datasets-open-parkeerdata)
+    - [The data I need](#the-data-i-need)
+- [Concept: Parkeermogelijkheden](#concept-parkeermogelijkheden)
 
 ## Creating a Concept
 

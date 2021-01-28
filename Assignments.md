@@ -1,6 +1,7 @@
-# Tech-Track
+<h1> Tech-Track </h1>
 
-- [Tech-Track](#tech-track)
+**Table of Content**
+
 - [Functional Programming](#functional-programming)
 - [Frontend Data](#frontend-data)
 - [Frontend Applications](#frontend-applications)

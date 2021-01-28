@@ -1,13 +1,15 @@
-# D3js
+<h1>D3js</h1>
 
 > [D3.js](https://d3js.org) is a JavaScript library for manipulating documents based on data. D3 helps you bring data to life using HTML, SVG, and CSS. D3’s emphasis on web standards gives you the full capabilities of modern browsers without tying yourself to a proprietary framework, combining powerful visualization components and a data-driven approach to DOM manipulation.
 
-- [D3js](#d3js)
+**Table of Contents**
+
 - [Grabbing the Data](#grabbing-the-data)
 - [Manipulating the Data](#manipulating-the-data)
 	- [Formating & Reducing](#formating--reducing)
 	- [Transfomring Data.](#transfomring-data)
 - [Manipulating The DOM](#manipulating-the-dom)
+	- [d3-selection](#d3-selection)
 
 # Grabbing the Data
 
@@ -100,7 +102,7 @@ The map function I wrote produces a new array with only the values I need.
 
 `Input:`
 
-```json
+```js
 {
 	"id": 1,
 	"name": "P+R Station Appingedam (Appingedam)",
@@ -132,8 +134,8 @@ The map function I wrote produces a new array with only the values I need.
 
 `Output:`
 
-```json
-[{
+```js
+{
 	"id": 1,
 	"name": "P+R Station Appingedam (Appingedam)",
 	"province": "Groningen",
@@ -145,7 +147,7 @@ The map function I wrote produces a new array with only the values I need.
 	"minHeign": 0
 },{
 	...
-}]
+}
 ```
 
 ## Transfomring Data.
@@ -195,3 +197,9 @@ export const nestedData = (data) => {
 ```
 
 # Manipulating The DOM
+
+## d3-selection
+
+d3-selection has alternative methods to `document.querySelector()` called `d3.select()`
+
+This method creates a d3 selection object with helper methods that can be used to manipulate the dom.

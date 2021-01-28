@@ -1,25 +1,24 @@
-# The Survey Exercise
+<h1>The Survey Exercise</h1>
 
 > Before we started using the data from the opendata.rdw.nl, we had to do an exercise to process the data from the survey
 
-*Table of Contents*
+**Table of Contents**
 
-- [The Survey Exercise](#the-survey-exercise)
-  - [About the exercise](#about-the-exercise)
-  - [Getting the Data](#getting-the-data)
-    - [First attempt](#first-attempt)
-    - [Next Step](#next-step)
-      - [Improvements](#improvements)
-    - [Final version](#final-version)
-  - [Filter The Data](#filter-the-data)
-    - [Get data by column name](#get-data-by-column-name)
-  - [Clean the Data](#clean-the-data)
-    - [Cleaning Dates](#cleaning-dates)
-      - [Birthdates](#birthdates)
-      - [Time Travel Dates](#time-travel-dates)
-    - [Cleaning Dates Improvements](#cleaning-dates-improvements)
-  - [Manipulate The Data](#manipulate-the-data)
-    - [Calculate Siblings](#calculate-siblings)
+- [About the exercise](#about-the-exercise)
+- [Getting the Data](#getting-the-data)
+  - [First attempt](#first-attempt)
+  - [Next Step](#next-step)
+    - [Improvements](#improvements)
+  - [Final version](#final-version)
+- [Filter The Data](#filter-the-data)
+  - [Get data by column name](#get-data-by-column-name)
+- [Clean the Data](#clean-the-data)
+  - [Cleaning Dates](#cleaning-dates)
+    - [Birthdates](#birthdates)
+    - [Time Travel Dates](#time-travel-dates)
+  - [Cleaning Dates Improvements](#cleaning-dates-improvements)
+- [Manipulate The Data](#manipulate-the-data)
+  - [Calculate Siblings](#calculate-siblings)
 
 ## About the exercise
 
@@ -33,15 +32,15 @@ In my first attempt to log the data to the console, I tried to open the local fo
 
 ```javascript
 fetch('../data/survey_id.json')
- .then((response) => {
-  return response.json();
- })
- .then((obj) => {
-  console.log(obj);
- })
- .catch((error) => {
-  console.error('nope');
- });
+	.then((response) => {
+		return response.json();
+	})
+	.then((obj) => {
+		console.log(obj);
+	})
+	.catch((error) => {
+		console.error('nope');
+	});
 ```
 
 This is the result i got from the console:
@@ -67,15 +66,15 @@ For better readability of the code i rewrote the code adding some callbacks
 ```javascript
 const data = '../data/survey_id.json';
 getData = (data) => {
- fetch(data)
-  .then(status)
-  .then(json)
-  .then((data) => {
-   console.log('Request succeeded with JSON response', data);
-  })
-  .catch((error) => {
-   console.error('nope' + error);
-  });
+	fetch(data)
+		.then(status)
+		.then(json)
+		.then((data) => {
+			console.log('Request succeeded with JSON response', data);
+		})
+		.catch((error) => {
+			console.error('nope' + error);
+		});
 };
 getData(data);
 ```
@@ -84,12 +83,12 @@ Get the response status
 
 ```javascript
 status = (response) => {
- if (response.status >= 200 && response.status < 300) {
-  console.log(response);
-  return Promise.resolve(response);
- } else {
-  return Promise.reject(new Error(response.statusText));
- }
+	if (response.status >= 200 && response.status < 300) {
+		console.log(response);
+		return Promise.resolve(response);
+	} else {
+		return Promise.reject(new Error(response.statusText));
+	}
 };
 ```
 
@@ -97,7 +96,7 @@ Read the JSON response
 
 ```javascript
 json = (response) => {
- return response.json();
+	return response.json();
 };
 ```
 
@@ -110,13 +109,13 @@ And changed function names to match the functionality.
 const data = '../data/Survey_Information_Design_clean-parsed.json';
 
 fetchJSON = (data) => {
- fetch(data)
-  .then(responseStatus)
-  .then(readResponseJSON)
-  .then(logResult)
-  .catch((error) => {
-   console.error('nope' + error);
-  });
+	fetch(data)
+		.then(responseStatus)
+		.then(readResponseJSON)
+		.then(logResult)
+		.catch((error) => {
+			console.error('nope' + error);
+		});
 };
 ```
 
@@ -124,12 +123,12 @@ Get Response Status
 
 ```javascript
 responseStatus = (response) => {
- if (response.status >= 200 && response.status < 300) {
-  console.log(response);
-  return Promise.resolve(response);
- } else {
-  return Promise.reject(new Error(response.statusText));
- }
+	if (response.status >= 200 && response.status < 300) {
+		console.log(response);
+		return Promise.resolve(response);
+	} else {
+		return Promise.reject(new Error(response.statusText));
+	}
 };
 ```
 
@@ -137,7 +136,7 @@ Read the response
 
 ```javascript
 readResponseJSON = (response) => {
- return response.json();
+	return response.json();
 };
 ```
 
@@ -145,7 +144,7 @@ log the results to the console.
 
 ```javascript
 logResult = (result) => {
- console.log(result);
+	console.log(result);
 };
 ```
 
@@ -159,16 +158,16 @@ To filter the data and find answers by column name i wrote this function.
 
 ```javascript
 function getAnswersByColName(results, colName) {
- if (results.length < 1) {
-  console.log('No Items in result');
-  return;
- }
- let resultByColName = [];
- for (result of results) {
-  resultByColName.push(result[colName]);
- }
- return resultByColName;
-};
+	if (results.length < 1) {
+		console.log('No Items in result');
+		return;
+	}
+	let resultByColName = [];
+	for (result of results) {
+		resultByColName.push(result[colName]);
+	}
+	return resultByColName;
+}
 ```
 
 ## Clean the Data
@@ -184,15 +183,15 @@ When I tried to calculate the age from a birthday `string` I found out that java
 To read these dates correctly the format had to be changed this function was my attempt to fix the problem:
 
 ```javascript
-  convertDateString = (date) => {
-    let convertedDates = [];
-    date.forEach(dateString => {
-        let dateParts = dateString.split('-');
-        let dateObj = new Date(+dateParts[2], dateParts[1] - 1, +dateParts[0]);
-        convertedDates.push(dateObj.toString())
-    });
-    return convertedDates
-}
+convertDateString = (date) => {
+	let convertedDates = [];
+	date.forEach((dateString) => {
+		let dateParts = dateString.split('-');
+		let dateObj = new Date(+dateParts[2], dateParts[1] - 1, +dateParts[0]);
+		convertedDates.push(dateObj.toString());
+	});
+	return convertedDates;
+};
 ```
 
 Input: `"13-01-1994"` Output: `Thu Jan 13 1994 00:00:00 GMT+0100 (CET)`
@@ -203,37 +202,32 @@ The birthday dates where pretty clean compared to the timetracel dates. The time
 
 ```javascript
 function transformDates(results) {
- console.log('Transform date function');
- let getDates = getAnswersByColName(results, 'tijdreisJaar');
- console.log(getDates);
- let newDates = formatDateString(getDates);
- console.log(newDates);
- return results;
-};
-
+	console.log('Transform date function');
+	let getDates = getAnswersByColName(results, 'tijdreisJaar');
+	console.log(getDates);
+	let newDates = formatDateString(getDates);
+	console.log(newDates);
+	return results;
+}
 ```
 
 ```javascript
 function formatDateString(date) {
- let convertedDates = [];
- date.forEach((dateString) => {
-  if (dateString) {
-   let dateParts = dateString
-    .replaceAll('-', '/')
-    .split('/');
-   let dateObj = new Date(
-    +dateParts[2],
-    dateParts[1] - 1,
-    +dateParts[0]
-   );
-   convertedDates.push(dateObj.toString());
-  }
-  
- });
- console.log(convertedDates);
- return convertedDates;
-};
-
+	let convertedDates = [];
+	date.forEach((dateString) => {
+		if (dateString) {
+			let dateParts = dateString.replaceAll('-', '/').split('/');
+			let dateObj = new Date(
+				+dateParts[2],
+				dateParts[1] - 1,
+				+dateParts[0]
+			);
+			convertedDates.push(dateObj.toString());
+		}
+	});
+	console.log(convertedDates);
+	return convertedDates;
+}
 ```
 
 ### Cleaning Dates Improvements
@@ -248,14 +242,14 @@ I tried to calculate the amount of siblings an object has by combining the amoun
 
 ```javascript
 calcSiblings = (result) => {
- let siblings = [];
- for (let i = 0; i < result.length; i++) {
-  let getBrothers = result[i].hoeveelheidBroers;
-  let getSisters = result[i].hoeveelheidZussen;
-  siblings.push(getBrothers + getSisters);
- }
- console.log(siblings);
- return;
+	let siblings = [];
+	for (let i = 0; i < result.length; i++) {
+		let getBrothers = result[i].hoeveelheidBroers;
+		let getSisters = result[i].hoeveelheidZussen;
+		siblings.push(getBrothers + getSisters);
+	}
+	console.log(siblings);
+	return;
 };
 ```
 
@@ -264,23 +258,23 @@ The output of this method wasn't correct because 2 strings of numbers being adde
 Example:
 
 ```javascript
-"2" + "1" = "21"
+'2' + '1' = '21';
 ```
 
 To Fix this problem I had to write a function to convert number properties inside a string to a number property.
 
 ```javascript
 stringToNumber = (results) => {
- console.log('str to nm');
- console.log(results);
- for (let i = 0; i < results.length; i++) {
-  let obj = results[i];
-  for (let prop in obj) {
-   if (obj.hasOwnProperty(prop) && !isNaN(obj[prop])) {
-    obj[prop] = +obj[prop];
-   }
-  }
- }
- return results;
+	console.log('str to nm');
+	console.log(results);
+	for (let i = 0; i < results.length; i++) {
+		let obj = results[i];
+		for (let prop in obj) {
+			if (obj.hasOwnProperty(prop) && !isNaN(obj[prop])) {
+				obj[prop] = +obj[prop];
+			}
+		}
+	}
+	return results;
 };
 ```
