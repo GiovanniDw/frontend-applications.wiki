@@ -6,8 +6,6 @@
 - [Grabbing the Data](#grabbing-the-data)
 - [Manipulating the Data](#manipulating-the-data)
 	- [Formating & Reducing](#formating--reducing)
-		- [`Input`](#input)
-			- [`Output`](#output)
 	- [Transfomring Data.](#transfomring-data)
 - [Manipulating The DOM](#manipulating-the-dom)
 
@@ -78,6 +76,8 @@ const cleanUsage = (d) => {
 
 After manipulating and cleaning the data. I wanted the results to be formatted and reduced.
 
+`Function:`
+
 ```js
 export const formatData = (data) => {
 	return data.map((d) => {
@@ -98,7 +98,7 @@ export const formatData = (data) => {
 
 The map function I wrote produces a new array with only the values I need.
 
-### `Input`
+`Input:`
 
 ```json
 {
@@ -123,13 +123,14 @@ The map function I wrote produces a new array with only the values I need.
 	"openingTimes": "1",
 	"tariffs": "1",
 	"Operator": "Appingedam"
-},{
-...
+},
+{
+	...
 }
 
 ```
 
-#### `Output`
+`Output:`
 
 ```json
 {
@@ -142,16 +143,14 @@ The map function I wrote produces a new array with only the values I need.
 	"longitude": 6.8620881539554,
 	"capacity": 22,
 	"minHeign": 0
-},{
-	...
-}
+},{...}
 ```
 
 ## Transfomring Data.
 
 To create a pie chart I had to manipulate and nest values. To do this I used the `rollups` function from `d3`. This function returns a nested array.
 
-Function: `nestedData()`
+`Function:`
 
 ```js
 export const nestedData = (data) => {
@@ -183,7 +182,7 @@ export const nestedData = (data) => {
 
 ```
 
-**`Output:`**
+`Output:`
 
 ```js
 [
