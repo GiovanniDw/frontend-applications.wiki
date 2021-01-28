@@ -9,8 +9,6 @@
 		- [`Input`](#input)
 			- [`Output`](#output)
 	- [Transfomring Data.](#transfomring-data)
-		- [**`Input:`**](#input-1)
-			- [**`Output:`**](#output-1)
 - [Manipulating The DOM](#manipulating-the-dom)
 
 # Grabbing the Data
@@ -153,7 +151,7 @@ The map function I wrote produces a new array with only the values I need.
 
 To create a pie chart I had to manipulate and nest values. To do this I used the `rollups` function from `d3`. This function returns a nested array.
 
-`nestedData()`
+Function: `nestedData()`
 
 ```js
 export const nestedData = (data) => {
@@ -166,7 +164,7 @@ export const nestedData = (data) => {
 };
 ```
 
-### **`Input:`**
+`Input:`
 
 ```json
 {
@@ -185,7 +183,7 @@ export const nestedData = (data) => {
 
 ```
 
-#### **`Output:`**
+**`Output:`**
 
 ```js
 [
