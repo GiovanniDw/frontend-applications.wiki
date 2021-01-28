@@ -143,7 +143,9 @@ The map function I wrote produces a new array with only the values I need.
 	"longitude": 6.8620881539554,
 	"capacity": 22,
 	"minHeign": 0
-},{...}]
+},{
+	...
+}]
 ```
 
 ## Transfomring Data.
