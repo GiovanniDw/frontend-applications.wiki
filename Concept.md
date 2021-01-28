@@ -11,6 +11,8 @@ Find these insignts by exploring the datasets provided by [opendata.rdw.nl](http
   - [Datasets Open Parkeerdata](#datasets-open-parkeerdata)
     - [The data I need](#the-data-i-need)
 - [Concept: Parkeermogelijkheden](#concept-parkeermogelijkheden)
+  - [Research Questions](#research-questions)
+  - [Data](#data)
 
 ## Creating a Concept
 
@@ -124,6 +126,8 @@ https://opendata.rdw.nl/resource/hpi4-mynq.json
 
 > Parkeermogelijkheden
 
+## Research Questions
+
 -   **Wat voor parkeermogelijkheden zijn er in Nederland?**
 
     -   Welke parkeermogelijkheid zorgt voor de meeste parkeerplaatsen?
@@ -133,3 +137,72 @@ https://opendata.rdw.nl/resource/hpi4-mynq.json
     -   Is er een verband tussen de verschillende soorten parkeermogelijkheden en het gebied?
 
         Is er een verschil te zien binnen en buiten de randstad?
+
+## Data
+
+The parking data that's used in this project - [api.openparking.nl⤴︎](https://www.parkeerdatacatalogus.nl/#parkeerdata)
+
+initial data form `.csv` file
+
+```csv
+id,name,staticDataUrl,dynamicDataUrl,limitedAccess,uuid,latitude,longitude,city,country_code,province,region,mark,usage,accessPoints,capacity,contactPersons,minimumHeightInMeters,openingTimes,tariffs,Operator
+1,P+R Station Appingedam (Appingedam),https://npropendata.rdw.nl//parkingdata/v2/static/fc749565-1fe9-42f0-920a-3b4e718d62f9,,0,fc749565-1fe9-42f0-920a-3b4e718d62f9,53.325488634795,6.8620881539554,Appingedam,nl,Groningen,Noord-Nederland,good,park and ride,1,22,1,0,1,1,Appingedam
+```
+
+The `dsv()` function from `d3` transforms the data from a `.csv` file into a javascript object.
+
+The `autoType` function from `d3` transforms the values from the object into the values that can be used in `javascript`
+
+```js
+dsv(';', url, autoType, cleanParkingData).then(setData);
+```
+
+`output:`
+
+```js
+{
+	"id": 1,
+	"name": "P+R Station Appingedam (Appingedam)",
+	"staticDataUrl": "https://npropendata.rdw.nl//parkingdata/v2/static/fc749565-1fe9-42f0-920a-3b4e718d62f9",
+	"dynamicDataUrl": "",
+	"limitedAccess": "0",
+	"uuid": "fc749565-1fe9-42f0-920a-3b4e718d62f9",
+	"latitude": 53.325488634795,
+	"longitude": 6.8620881539554,
+	"city": "Appingedam",
+	"country_code": "nl",
+	"province": "Groningen",
+	"region": "Noord-Nederland",
+	"mark": "good",
+	"usage": "P+R Parkeerplaats",
+	"accessPoints": "1",
+	"capacity": 22,
+	"contactPersons": "1",
+	"minimumHeightInMeters": 0,
+	"openingTimes": "1",
+	"tariffs": "1",
+	"Operator": "Appingedam"
+},
+{
+	...
+}
+
+```
+
+after reducing the output the new object is as follows:
+
+```js
+{
+	"id": 1,
+	"name": "P+R Station Appingedam (Appingedam)",
+	"province": "Groningen",
+	"usage": "P+R Parkeerplaats",
+	"city": "Appingedam",
+	"latitude": 53.325488634795,
+	"longitude": 6.8620881539554,
+	"capacity": 22,
+	"minHeign": 0
+},{
+	...
+}
+```
